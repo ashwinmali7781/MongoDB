@@ -24,8 +24,3 @@ It is focused purely on the database layer without any frontend.
 - Node.js
 - Mongoose (ODM)
 - MongoDB Shell / MongoDB Compass
-
----
-
-## 📂 Project Structure
-
